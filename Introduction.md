@@ -23,7 +23,9 @@ Demographic Data for US Zip Codes from simplyanalytics.com
 Variables related to population, income, education level, racial/gender/age distribution 
 
 # Machine Learning Techniques 
-* LASSO to do variable selection 
+* LASSO to do variable selection
+* Random Forest Trees
+* Ridge Regression 
 * Principal Component Analysis
 * Support Vector Machines
 * Convolutional Neural Networks
