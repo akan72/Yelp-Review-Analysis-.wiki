@@ -14,3 +14,11 @@ than 0.5-rounded measure given)
 
 We further created binary variables based on string detection of keywords in the ‘categories’ field of the business. Examples include  isFastFood, isItalian, isHispanic,  etc. All these variables were value 1 in the range of 10% to 35% of the dataset. In the end, the data had 8742 rows for unique businesses, with 48 variables and data from 119 unique ZIP codes.
 We created a correlogram with some of our demographic and food category variables, shown below.
+
+![Correlogram](https://github.com/akan72/Yelp-Review-Analysis-/blob/master/images/Screen%20Shot%202018-04-27%20at%2010.23.51%20AM.png)
+
+Many of the demographic variables are heavily correlated with each other as expected, such as  medianIncome ,  percBachelors , and the racial distribution variables. The binary cuisine variables are only loosely correlated with each other and demographics, implying they are viable predictors. We decided to use median income as a proxy for all demographic statistics to see the underlying distribution.
+3
+ 
+4
+  The left histogram displays the distribution of median income across ZIP codes, It is approximately normal, showing the wide range of demographics represented in the Phoenix area. On the right is the distribution of the response variable, average review stars. It is slightly skewed towards 3 and 4 stars, with the median being around 3.5 stars.
