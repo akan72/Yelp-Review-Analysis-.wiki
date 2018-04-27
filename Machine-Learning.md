@@ -41,10 +41,13 @@ Naive Bayes is a classification methods that we did not learn in STOR 565, but d
 to implement it. Naive Bayes simply assumes that the predictors are all independent of one another, and uses Bayes theorem to calculate the probability that a certain observation will fall within a certain category.
 We saw this as a good fit, given we were performing classification. When we ran our model, we noticed that all of our observations were being classified as a “successful” restaurant. We then tweaked our sample size and saw that all observations were being classified as “unsuccessful”. We concluded that this was simply because the model was not able to distinguish the attributes that classified a restaurant as successful or unsuccessful, and thus took the majority that the training data was classified by. In the discussion part of this work, we discuss the steps we can take to enable Naive Bayes to classify this data set more accurately.
 
-
+![naivebayes](https://github.com/akan72/Yelp-Review-Analysis-/blob/master/images/naivebayes1.png)
 
 ## Decision Trees
 We decided to try and implement several tree-based methods because of their increased interpretability. Without any additional pruning or other modifications to our dataset, our decision tree model split the data into the two classes with 3 different terminal nodes. The two features that our model decided to split on were the number of reviews that a business had and whether or not it was a fast food business.
+
+![decisiontree](https://github.com/akan72/Yelp-Review-Analysis-/blob/master/images/decisiontree.png)
+
   The selection of these two features can provide some insight into performance of restaurants based on their type and age/popularity, as evidenced by number of reviews. If a business has a large number of reviews, or a smaller number and is not fast food, then it will likely be rated well. If it has a low number of reviews and is fast food, then it will likely be rated poorly.
 These insights could be due to the fact that high amounts of competition within the restaurant industry ensure that only those with good service and food (and therefore a good rating) survive enough to have a large number of reviews. Because fast food restaurants often
 privilege quick service and low prices over quality, they are likely to be rated worse; this only gets worse if a small number of reviews exist and bad reviews are less likely to be balanced out by good ones.
