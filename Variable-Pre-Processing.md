@@ -8,8 +8,8 @@ Our data was derived from two main sources. The first source was the Yelp Challe
 The second source was census demographic data pulled from  SimplyAnalytics . Through the platform, we created a 30 mile radius around Phoenix, Arizona and retrieved data for all the ZIP codes in the data. We included the population, racial distribution, age distribution, median income, and percent with a Bachelor’s degree for each ZIP code. We decided to isolate our data to only one city because every city varies in factors that would lead to better restaurant reviews. We chose Phoenix specifically because it was the largest city represented with a mainly local market for its restaurants. Las Vegas was the largest overall, but it had too many confounding factors, such as the large tourist population and geographic concentration.
 We then had to aggregate the reviews, user, business, and demographic data by business ID to form one coherent table. To do this, we first merged all the tables together by business ID, and demographics by ZIP code, creating a data frame with each row being a review with all the
 details of the location, business, and user. This provided us all the data to condense the table into having one row for each business. Examples of aggregated variables are:
-● avgUserPastReview : Average stars given by the user in past reviews
-● avgReviewStars:  Average stars for restaurant aggregated from review level (more precise
+* avgUserPastReview : Average stars given by the user in past reviews
+* avgReviewStars:  Average stars for restaurant aggregated from review level (more precise
 than 0.5-rounded measure given)
 
 We further created binary variables based on string detection of keywords in the ‘categories’ field of the business. Examples include  isFastFood, isItalian, isHispanic,  etc. All these variables were value 1 in the range of 10% to 35% of the dataset. In the end, the data had 8742 rows for unique businesses, with 48 variables and data from 119 unique ZIP codes.
