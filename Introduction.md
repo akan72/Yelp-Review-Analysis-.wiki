@@ -35,4 +35,6 @@ Variables related to population, income, education level, racial/gender/age dist
 * Joining together all of the different tables 
 * Reducing the very high dimensionality of the data 
 
+# Acknowledgments
+We would like to thank *Dr. Yufeng Liu* for his guidance and support throughout this Spring 2018 semester.
 ***
