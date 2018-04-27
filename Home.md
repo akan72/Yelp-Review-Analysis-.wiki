@@ -6,14 +6,14 @@ To view an section of our Yelp Analysis, click on the link you want below.
 [https://github.com/akan72/Yelp-Review-Analysis-/wiki/Introduction](Introduction)
 
 ### Data Preprocessing:
-[https://github.com/akan72/Yelp-Review-Analysis-/wiki/Data-Preprocessing](Data Preprocessing)
+[https://github.com/akan72/Yelp-Review-Analysis-/wiki/Data-Preprocessing](DataPreprocessing)
 
 ### Machine Learning:
-[https://github.com/akan72/Yelp-Review-Analysis-/wiki/Machine-Learning](Machine Learning)
+[https://github.com/akan72/Yelp-Review-Analysis-/wiki/Machine-Learning](MachineLearning)
 
 ### Discussion & Future Work:
-[https://github.com/akan72/Yelp-Review-Analysis-/wiki/Discussion-&-Future-Work](Discussion & Future Work)
+[https://github.com/akan72/Yelp-Review-Analysis-/wiki/Discussion-&-Future-Work](DiscussionFuture Work)
 
 
 To view our entire report in one page (if needed):
-[https://github.com/akan72/Yelp-Review-Analysis-/blob/master/Group.2.Report.pdf](Report)
+[Yelp-Review-Analysis-/Group.2.Report.pdf](Report)
