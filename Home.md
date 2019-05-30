@@ -1,6 +1,6 @@
 Welcome to the Yelp-Review-Analysis- wiki!
 
-To view an section of our Yelp Analysis, click on the link you want below.
+To view a section of our Yelp Analysis, click on the link you want below.
 
 ### Introduction:
 [https://github.com/akan72/Yelp-Review-Analysis-/wiki/Introduction](Introduction)
